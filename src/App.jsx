@@ -10,6 +10,31 @@ import {
   Boxes, ScrollText, BookOpen, Waves, Landmark, Trash2, Pencil,
   Paperclip, ChevronDown, Check,
 } from "lucide-react";
+import { getTransactions } from "./services/transactionService";
+
+const loadData = async () => {
+    const data = await getTransactions();
+    setTransactions(data);
+}
+
+import { addTransaction } from "./services/transactionService";
+
+await addTransaction({
+
+    tanggal,
+
+    jenis,
+
+    kategori,
+
+    nama,
+
+    deskripsi,
+
+    nominal,
+
+    status
+});
 
 /* ============================================================
    DJAYA MURSHODOH GROUP — Sistem Finansial Internal
